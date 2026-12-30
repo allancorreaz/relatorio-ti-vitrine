@@ -2,7 +2,9 @@
 
 Gera o relatório semanal de TI a partir dos chamados, em PDF e com o e-mail pronto.
 
-> Repositório de apresentação. O código é privado e não há dados de empresas aqui.
+> **Status: em desenvolvimento, uso interno.**
+>
+> Repositório de apresentação. O código é privado e não há dados de empresas aqui. A ferramenta web tem [privacidade](https://relatorio-semanal-ti-theta.vercel.app/privacidade.html), [termos](https://relatorio-semanal-ti-theta.vercel.app/termos.html) e [cookies](https://relatorio-semanal-ti-theta.vercel.app/cookies.html).
 
 ## Como funciona
 
